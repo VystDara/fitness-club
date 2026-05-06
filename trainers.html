@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Club | Тренеры</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <!-- Свой стиль -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Та же навигация, что и на главной, но активный пункт "Тренеры" -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand" href="index.html">💪 FitnessClub</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Главная</a></li>
+                <li class="nav-item"><a class="nav-link active" href="trainers.html">Тренеры</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#schedule">Расписание</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contacts">Контакты</a></li>
+            </ul>
+            <div class="d-flex">
+                <button class="btn btn-outline-light me-2" data-bs-toggle="modal" data-bs-target="#loginModal">Вход</button>
+                <button class="btn btn-warning">Абонемент 🎟️</button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- Блок с тренерами -->
+<section class="container my-5">
+    <h1 class="text-center mb-5">Наши профессиональные тренеры</h1>
+    <div class="row">
+        <!-- Тренер 1 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Anna.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Анна">
+                <div class="card-body">
+                    <h5 class="card-title">Анна Иванова</h5>
+                    <p class="text-muted">Фитнес-инструктор, диетолог</p>
+                    <p>Специализация: похудение, коррекция фигуры, функциональный тренинг. Стаж 8 лет. Автор программы «Здоровая спина».</p>
+                    <div class="social-links">
+                        <a href="#" class="text-dark me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Тренер 2 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Max.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Максим">
+                <div class="card-body">
+                    <h5 class="card-title">Максим Орлов</h5>
+                    <p class="text-muted">Персональный тренер, бодибилдинг</p>
+                    <p>КМС по пауэрлифтингу. Тренировки для набора массы, увеличения силы. Индивидуальный подход.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-dark me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Тренер 3 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Yoga.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Елена">
+                <div class="card-body">
+                    <h5 class="card-title">Елена Смирнова</h5>
+                    <p class="text-muted">Инструктор йоги и пилатеса</p>
+                    <p>Сертифицированный преподаватель хатха-йоги. Помогает восстановить баланс, снять стресс, улучшить гибкость.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-dark me-2"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-dark"><i class="fab fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-4">
+        <!-- Тренер 4 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Dim.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Дмитрий">
+                <div class="card-body">
+                    <h5 class="card-title">Дмитрий Козлов</h5>
+                    <p class="text-muted">Кроссфит-тренер</p>
+                    <p>Мастер спорта по тяжёлой атлетике. Проводит групповые и индивидуальные WOD, готовит к соревнованиям.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Тренер 5 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Dans.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Ольга">
+                <div class="card-body">
+                    <h5 class="card-title">Ольга Васильева</h5>
+                    <p class="text-muted">Аэробика, танцы, Zumba</p>
+                    <p>Энергичные занятия под музыку. Помогают сбросить вес весело и с пользой.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Тренер 6 -->
+        <div class="col-md-4 mb-4">
+            <div class="card h-100 text-center p-3">
+                <img src="img/Box.jpg" class="card-img-top rounded-circle mx-auto mt-3" style="width: 150px; height: 150px; object-fit: cover;" alt="Павел">
+                <div class="card-body">
+                    <h5 class="card-title">Павел Новиков</h5>
+                    <p class="text-muted">Бокс, единоборства</p>
+                    <p>Кандидат в мастера спорта по боксу. Групповые и персональные тренировки по самообороне и боксу для любителей.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПОДВАЛ (такой же, как на главной) -->
+<footer id="contacts">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4">
+                <h5>Контакты</h5>
+                <p><i class="fas fa-map-marker-alt"></i> г. Москва, ул. Фитнесная, 10</p>
+                <p><i class="fas fa-phone"></i> +7 (999) 123-45-67</p>
+                <p><i class="fas fa-envelope"></i> info@fitnessclub.ru</p>
+            </div>
+            <div class="col-md-4">
+                <h5>Мы в соцсетях</h5>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <h5>Подписка на новости</h5>
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ваш email">
+                    <button class="btn btn-outline-light" type="button">Подписаться</button>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-3">© 2025 FitnessClub. Все права защищены.</div>
+    </div>
+</footer>
+
+<!-- Модальное окно входа (скопировано с главной) -->
+<div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Вход в личный кабинет</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form>
+                    <div class="mb-3">
+                        <label>Email</label>
+                        <input type="email" class="form-control" placeholder="example@mail.ru">
+                    </div>
+                    <div class="mb-3">
+                        <label>Пароль</label>
+                        <input type="password" class="form-control" placeholder="Пароль">
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Войти</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
